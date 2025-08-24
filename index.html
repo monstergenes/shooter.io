@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Exile&display=swap&effect=3d-float" rel="stylesheet">
   <title>Ruby Space Shooting Game</title>
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Exile&display=swap&effect=3d-float');
     body {
       margin: 0;
       display: flex;
@@ -13,12 +15,12 @@
       height: 100vh;
       background-color: black;
       color: white;
-      font-family: Arial, sans-serif;
+      font-family: "Exile", system-ui;
     }
     canvas {
       border: 1px solid white;
     }
-    #score {
+    h1, #score, .font-effect-3d-float {
       position: absolute;
       top: 10px;
       left: 10px;
@@ -28,7 +30,9 @@
   </style>
 </head>
 <body>
-  <div id="score">Score: 0</div>
+  <div id="score">
+    <h1 class="font-effect-3d-float">Score: 0</h1>
+  </div>
   <canvas id="gameCanvas" width="640" height="480"></canvas>
   <script>
     const canvas = document.getElementById('gameCanvas');
@@ -75,3 +79,4 @@
   </script>
 </body>
 </html>
+
